@@ -1,0 +1,25 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+secrets.json
+*.pem
+
+# Python artifacts and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+echo .vs/>> .gitignore

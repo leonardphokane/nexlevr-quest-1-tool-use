@@ -1,0 +1,17 @@
+﻿{
+  "solar-lamp": {
+    "name": "Solar Study Lamp",
+    "price_zar": 249.99,
+    "in_stock": true
+  },
+  "wifi-router": {
+    "name": "Portable LTE Wi-Fi Router",
+    "price_zar": 699.00,
+    "in_stock": true
+  },
+  "power-bank": {
+    "name": "20,000mAh Fast-Charge Power Bank",
+    "price_zar": 450.00,
+    "in_stock": false
+  }
+}
